@@ -1,0 +1,19 @@
+flutter_native_splash:
+
+  color: "#29384D"
+  
+  image: lib/App_Assets/images/routeLogo.png
+  
+  # Platform specific settings
+  android: true
+  ios: true
+  web: true
+
+  # Optional settings for Android 12+ Splash Screen API compliance
+  android_12:
+    image:  lib/App_Assets/images/routeLogo.png # Icon without background
+    color: "#29384D"
+
+  # Optional: Dark mode support
+  color_dark: "#29384D"
+  image_dark: lib/App_Assets/images/routeLogo.png

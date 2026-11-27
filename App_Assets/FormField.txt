@@ -1,0 +1,6 @@
+TextFormField(
+                      cursorColor: AppColors.goldColor,
+                      cursorErrorColor: AppColors.lightRedColor,
+                      controller: TextEditingController(text: 'User Name'),
+                      textDirection: TextDirection.ltr,
+                    ),
